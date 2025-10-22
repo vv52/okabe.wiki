@@ -1,7 +1,3 @@
-
-# **Okabe Wordlist**
------
-
 ## Math
 
 ### Binary Operations
@@ -14,3 +10,14 @@
 | `//` | `( a b -- c )`   | c is the floored integer quotient of a divided by b
 | `/%` | `( a b -- c d )` | c is the integer quotient of a divided by b and d is the remainder
 | `%`  | `( a b -- c )`   | c is the remainder of a divided by b
+
+### Unary Operations
+| Word | Stack | Info
+|:----:|:------|:-----|
+
+| `sqrt` | ( a -- sqrt(a) ) | square root of a
+| `++` | ( a -- b ) | b is a plus 1
+| `--` | ( a -- b ) | b is a minus 1
+| `trunc` | ( a -- b ) | b is a with everything to the right of the decimal point removed, leaving an integer 
+| `floor` | ( a -- b ) | b is a with everything to the right of the decimal point rounded down to the nearest integer
+| `ceil` | ( a -- b ) | b is a with everything to the right of the decimal point rounded up to the nearest integer
