@@ -72,3 +72,9 @@
 | `\|` | `( a b -- t )` | t is 1 if a and/or b are 1, otherwisw t is 0
 | `x\|` | `( a b -- t )` | t is 1 if only a or b is 1, otherwise t is 0
 | `!` | `( a -- b )` | if a is 1, b is 0; if a is 0, b is 1
+
+## Conditionals
+| Word | Stack | Usage | Info
+|:----:|:------|:------|:-----|
+| `?` | `( t -- )` | `pbool_result_int ( branch_quote ) ?` | pop stack, pop qstack, execute quote if 1, otherwise discard
+| `?:` | `( t -- )` | `pbool_result_int ( true_branch ) ( false_branch ) ?:` | pop stack, pop qstack twice, execute first quote if 1, otherwise execute second quote
