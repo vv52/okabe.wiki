@@ -33,6 +33,8 @@
 | `over` | `( a b -- a b a )` | copy the second element from stack to top of stack
 | `tuck` | `( a b -- b a b )` | swap over
 | `roll` | `( [a .. z] n -- [a .. z, excl i] i )` | pop the stack and move the item at n index to the top of the stack
+| `.` | `( a -- )` | pop stack and echo number to standard output
+| `top` | `( a -- a )` | echo number on top of stack to standard output
 ### `rstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
@@ -45,6 +47,8 @@
 | `$dup` | `$( s -- s s )` | push copy of top of $stack to $stack
 | `$drop` | `$( s -- )` | discard top of $stack
 | `$swap` | `( s1 s2 -- s2 s1 )` | swap position of top two strings on $stack
+| `$` | `$( s -- )` | pop $stack and echo string to standard output
+| `$top` | `$( s -- s )` | echo string  on top of $stack to standard output
 ### `qstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
@@ -87,3 +91,4 @@
 | `include` | `$( s -- )` | `"okabe_file.ok" include` | store the current memory state; interpret okabe_file.ok until `private`; clear working memory but retain named entities such as procedures, variables, and arrays; restore original memory state
 | `private` | N/A | `private` | stop interpretation at this point when file is included
 | `memclear` | N/A | `memclear` | empty all stacks and defer register
+| `memdump` | N/A | `memdump` | print representation of current virtual memory state to standard output; include all stacks and defer register
