@@ -20,3 +20,20 @@
 | `trunc` | ( a -- b ) | b is a with everything to the right of the decimal point removed, leaving an integer 
 | `floor` | ( a -- b ) | b is a with everything to the right of the decimal point rounded down to the nearest integer
 | `ceil` | ( a -- b ) | b is a with everything to the right of the decimal point rounded up to the nearest integer
+
+## Stack
+# Stack (`stack')
+| Word | Stack | Info
+|:----:|:------|:-----|
+# RStack (`rstack`)
+| Word | Stack | Info
+|:----:|:------|:-----|
+# String Stack (`$stack`)
+| Word | Stack | Info
+|:----:|:------|:-----|
+# Quote Stack (`qstack`)
+| Word | Stack | Info
+|:----:|:------|:-----|
+# Array Stack (`@stack`)
+| Word | Stack | Info
+|:----:|:------|:-----|
