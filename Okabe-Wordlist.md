@@ -22,18 +22,18 @@
 | `ceil` | ( a -- b ) | b is a with everything to the right of the decimal point rounded up to the nearest integer
 
 ## Stack
-# Stack (`stack')
+### Stack `stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
-# RStack (`rstack`)
+### RStack `rstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
-# String Stack (`$stack`)
+### String Stack `$stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
-# Quote Stack (`qstack`)
+### Quote Stack `qstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
-# Array Stack (`@stack`)
+### Array Stack `@stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
