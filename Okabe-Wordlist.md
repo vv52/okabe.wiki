@@ -43,3 +43,19 @@
 ### Array Stack `@stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
+
+## Pseudo-Boolean
+| Word | Stack | Info
+|:----:|:------|:-----|
+| `>` | `( a b -- a t )` | t is 1 if a is greater than b, otherwise t is 0
+| `>=` | `( a b -- a t )` | t is 1 is a is greater than or equal to b, otherwise t is 0
+| `>0` | `( a -- a t )` | t is 1 if a is greater than 0, otherwise t is 0
+| `<` | `( a b -- a t )` | t is 1 if a is less than b, otherwise t is 0
+| `<=` | `( a b -- a t )` | t is 1 is a is less than or equal to b, otherwise t is 0
+| `<0` | `( a b -- a t )` | t is 1 if a is less than 0, otherwise t is 0
+| `=` | `( a b -- a t )` | t is 1 if a is nearly equal to b, otherwise t is 0
+| `=0` | `( a -- a t )` | t is 1 if a is nearly equal to 0, otherwise t is 0
+| `&&` | `( a b -- t )` | t is 1 if a and b are both 1, otherwise t is 0
+| `|` | `( a b -- t )` | t is 1 if a and/or b are 1, otherwisw t is 0
+| `x|` | `( a b -- t )` | t is 1 if only a or b is 1, otherwise t is 0
+| `!` | `( a -- b )` | if a is 1, b is 0; if a is 0, b is 1
