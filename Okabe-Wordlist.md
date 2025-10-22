@@ -22,7 +22,7 @@
 | `ceil` | ( a -- b ) | b is a with everything to the right of the decimal point rounded up to the nearest integer
 
 ## Stack
-### Stack `stack`
+### `stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
 | `dup` | `( a -- a a )` | push copy of top of stack to stack
@@ -33,18 +33,26 @@
 | `over` | `( a b -- a b a )` | copy the second element from stack to top of stack
 | `tuck` | `( a b -- b a b )` | swap over
 | `roll` | `( [a .. z] n -- [a .. z, excl i] i )` | pop the stack and move the item at n index to the top of the stack
-### RStack `rstack`
+### `rstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
-### String Stack `$stack`
+| `>r` | `( a -- ) r( -- a )` | pop stack, push to rstack
+| `r>` | `( -- a ) r( a -- )` | pop rstack, push to stack
+| `rcmp` | `( a -- a t ) r( b -- )` | t is 1 if a is almost equal to b and 0 otherwise
+### `$stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
 | `$dup` | `$( s -- s s )` | push copy of top of $stack to $stack
 | `$drop` | `$( s -- )` | discard top of $stack
 | `$swap` | `( s1 s2 -- s2 s1 )` | swap position of top two strings on $stack
-### Quote Stack `qstack`
+### `qstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
+| `>q` | `$( s -- ) q( -- s )` | pop $stack, push to qstack
+| `q>` | `$( -- s ) q( s -- )` | pop qstack, push to $stack
+| `'` | `q( q -- q )` | execute top of qstack
+| `'.` | `q( q -- )` | pop qstack and execute
+| `'x` | `q( q -- )` | empty qstack
 ### Array Stack `@stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
