@@ -76,8 +76,8 @@
 ## Conditionals
 | Word | Stack | Usage | Info
 |:----:|:------|:------|:-----|
-| `?` | `( t -- )` | `pbool_result_int ( branch_quote ) ?` | pop stack, pop qstack, execute quote if 1, otherwise discard
-| `?:` | `( t -- )` | `pbool_result_int ( true_branch ) ( false_branch ) ?:` | pop stack, pop qstack twice, execute first quote if 1, otherwise execute second quote, discard the quote that was not executed
+| `?` | `( t -- ) q( t --  )` | `pbool_result_int ( branch_quote ) ?` | pop stack, pop qstack, execute quote if 1, otherwise discard
+| `?:` | `( t -- ) q( t f -- )` | `pbool_result_int ( true_branch ) ( false_branch ) ?:` | pop stack, pop qstack twice, execute first quote if 1, otherwise execute second quote, discard the quote that was not executed
 
 ## Meta
 | Word | Stack | Usage | Info
