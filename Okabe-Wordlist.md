@@ -25,6 +25,9 @@
 ### Stack `stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
+| `dup` | `( a -- a a )` | push copy of top of stack to stack
+| `drop` | `( a -- a )` | discard top of stack
+| `swap` | `( a b -- b a )` | swap position of top two numbers on stack
 ### RStack `rstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
