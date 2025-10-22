@@ -53,7 +53,7 @@
 | `'` | `q( q -- q )` | execute top of qstack
 | `'.` | `q( q -- )` | pop qstack and execute
 | `'x` | `q( q -- )` | empty qstack
-### Array Stack `@stack`
+### `@stack`
 | Word | Stack | Info
 |:----:|:------|:-----|
 
