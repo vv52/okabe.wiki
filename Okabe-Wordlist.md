@@ -14,7 +14,6 @@
 ### Unary Operations
 | Word | Stack | Info
 |:----:|:------|:-----|
-
 | `sqrt` | ( a -- sqrt(a) ) | square root of a
 | `++` | ( a -- b ) | b is a plus 1
 | `--` | ( a -- b ) | b is a minus 1
