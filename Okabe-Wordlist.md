@@ -82,8 +82,8 @@
 ## Meta
 | Word | Stack | Usage | Info
 |:----:|:------|:------|:-----|
-| `proc` | `$( s -- ) q( q -- )` | `"proc_name" ( proc_quote ) proc` >> `proc_name` | pop $stack and qstack, store quote as a named procedure / word at the given strinf (note: string is stripped of whitespace before saving)
+| `proc` | `$( s -- ) q( q -- )` | `"proc_name" ( proc_quote ) proc` >> `proc_name` | pop $stack and qstack, store quote as a named procedure / word at the given string (note: string is stripped of whitespace before saving)
 | `cmd` | `$( s -- )` | `"console command -w args" cmd` | pop string stack and pipe to terminal, print output and exit code
 | `include` | `$( s -- )` | `"okabe_file.ok" include` | store the current memory state; interpret okabe_file.ok until `private`; clear working memory but retain named entities such as procedures, variables, and arrays; restore original memory state
 | `private` | N/A | `private` | stop interpretation at this point when file is included
-| `memclear` | N/A | empty all stacks and defer register
+| `memclear` | N/A | `memclear` | empty all stacks and defer register
