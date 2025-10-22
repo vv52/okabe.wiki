@@ -29,7 +29,7 @@
 | `drop` | `( a -- )` | discard top of stack
 | `swap` | `( a b -- b a )` | swap position of top two numbers on stack
 | `rot` | `( a b c -- b c a )` | move third element of stack to top of stack
-| `pick` | `( [a .. z] n -- [a .. z, excl i] i )` | pop the stack and copy the item at n index to the top of the stack
+| `pick` | `( [a .. z] n -- [a .. z] i )` | pop the stack and copy the item at n index to the top of the stack
 | `over` | `( a b -- a b a )` | copy the second element from stack to top of stack
 | `tuck` | `( a b -- b a b )` | swap over
 | `roll` | `( [a .. z] n -- [a .. z, excl i] i )` | pop the stack and move the item at n index to the top of the stack
