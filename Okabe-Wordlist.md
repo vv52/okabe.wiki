@@ -29,12 +29,14 @@
 | `drop` | `( a -- )` | discard top of stack
 | `swap` | `( a b -- b a )` | swap position of top two numbers on stack
 | `rot` | `( a b c -- b c a )` | move third element of stack to top of stack
+| `-rot` | `( b c a -- a b c )` | move top element on stack to third position
 | `pick` | `( [a .. z] n -- [a .. z] i )` | pop the stack and copy the item at n index to the top of the stack
 | `over` | `( a b -- a b a )` | copy the second element from stack to top of stack
 | `tuck` | `( a b -- b a b )` | swap over
 | `roll` | `( [a .. z] n -- [a .. z, excl i] i )` | pop the stack and move the item at n index to the top of the stack
 | `.` | `( a -- )` | pop stack and echo number to standard output
 | `top` | `( a -- a )` | echo number on top of stack to standard output
+| `to$` | `( num -- ) $( -- num )` | pop stack and push as string to $stack
 ### `rstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
@@ -49,6 +51,11 @@
 | `$swap` | `( s1 s2 -- s2 s1 )` | swap position of top two strings on $stack
 | `$` | `$( s -- )` | pop $stack and echo string to standard output
 | `$top` | `$( s -- s )` | echo string  on top of $stack to standard output
+| `$len` | `$( s -- s ) ( -- len(s) )` | push length of string on top of $stack to stack
+| `&` | `$( s1 s2 -- s1and2 )` | concatenate top two strings on $stack, top string is the appended string 
+| `$>d` | `$( s -- ) d[ -- s ]` | pop $stack and store in defer register
+| `d>$` | `$( -- s ) d[ s -- ]` | push defer register contents to $stack and clear register 
+
 ### `qstack`
 | Word | Stack | Info
 |:----:|:------|:-----|
@@ -92,3 +99,10 @@
 | `private` | N/A | `private` | stop interpretation at this point when file is included
 | `memclear` | N/A | `memclear` | empty all stacks and defer register
 | `memdump` | N/A | `memdump` | print representation of current virtual memory state to standard output; include all stacks and defer register
+
+## File Operations
+| Word | Stack | Usage | Info
+|:----:|:------|:------|:-----|
+| `file` | `$( file_name -- )` | `"file_name" file` | open file_name for reading / writing
+| `close` | N/A | `close` | close currently open file
+| `fWritwLn` | `$( line -- )` | '"some text" fWriteLn` | pop $stack and write to currently open file
